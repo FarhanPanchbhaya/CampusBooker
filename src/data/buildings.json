@@ -1,51 +1,74 @@
 [
-	
 	{
 		"id": "BETHUNE",
 		"name": "Bethune College",
+		"shortName": "Bethune",
+		"code": "BC",
 		"allowed": true,
-		"center": [43.772998520567896, -79.50895426521782]
+		"center": [43.77318, -79.50898],
+		"hubPlacement": "top"
 	},
 	{
 		"id": "STONG",
 		"name": "Stong College",
+		"shortName": "Stong",
+		"code": "SC",
 		"allowed": true,
-		"center": [43.77275922866155, -79.50875003563763]
+		"center": [43.77276, -79.50852],
+		"hubPlacement": "bottom"
 	},
 	{
 		"id": "CALUMET",
 		"name": "Calumet College",
+		"shortName": "Calumet",
+		"code": "CC",
 		"allowed": true,
-		"center": [43.77282276528348, -79.50980032560953]
+		"center": [43.77282, -79.50982],
+		"hubPlacement": "left"
 	},
 	{
 		"id": "NEWCOLLEGE",
 		"name": "New College",
+		"shortName": "New College",
+		"code": "NC",
 		"allowed": true,
-		"center": [43.77104838661764, -79.50249245923226]
+		"center": [43.77105, -79.50236],
+		"hubPlacement": "top"
 	},
 	{
 		"id": "FOUNDERS",
 		"name": "Founders College",
+		"shortName": "Founders",
+		"code": "FC",
 		"allowed": true,
-		"center": [43.77600613395492, -79.50326895145703]
+		"center": [43.77602, -79.50333],
+		"hubPlacement": "left"
 	},
 	{
 		"id": "MCLAUGHLIN",
-		"name": "Mclaughlin College",
+		"name": "McLaughlin College",
+		"shortName": "McLaughlin",
+		"code": "MC",
 		"allowed": true,
-		"center": [43.77662827910622, -79.50260604900275]
+		"center": [43.77677, -79.50248],
+		"hubPlacement": "top"
 	},
 	{
 		"id": "VANIER",
 		"name": "Vanier College",
+		"shortName": "Vanier",
+		"code": "VC",
 		"allowed": true,
-		"center": [43.775519813619646, -79.50222135729662]
+		"center": [43.77549, -79.50224],
+		"hubPlacement": "right"
 	},
 	{
-		"id": "OTHER",
-		"name": "Other",
+		"id": "SCOTT",
+		"name": "Scott Library",
+		"shortName": "Scott Library",
+		"code": "SL",
 		"allowed": true,
-		"center": [43.77239803506958, -79.50549032078968]
+		"center": [43.7724, -79.50549],
+		"hubPlacement": "top"
 	}
 ]

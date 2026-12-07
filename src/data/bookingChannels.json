@@ -1,0 +1,69 @@
+{
+	"emailTemplateUrl": "https://docs.google.com/document/d/1auPJOzz7TTJqsqSYF-BdHR70B36nMHEmOoM2JrmjdqE/edit?usp=sharing",
+	"channels": {
+		"tuus": {
+			"label": "TUUS Student Organization Booking",
+			"summary": "Booking is handled through York's TUUS student organization reservation process.",
+			"links": [
+				{
+					"label": "Open TUUS Booking Form",
+					"url": "https://tuus.apps01.yorku.ca/machform_py/view.php?id=16918",
+					"primary": true
+				},
+				{
+					"label": "TUUS Space & Equipment Guide",
+					"url": "https://www.yorku.ca/tuus/reserving-space-equipment-registered-student-organizations/",
+					"primary": false
+				}
+			]
+		},
+		"bethune-self-service": {
+			"label": "Bethune Self-Service Booking",
+			"summary": "Bookable directly by Bethune students through the online self-service booking portal.",
+			"links": [
+				{
+					"label": "Open Bethune Booking Portal",
+					"url": "https://outlook.office.com/book/BCStudyRooms1@yuoffice.yorku.ca/?ismsaljsauthenabled=true",
+					"primary": true
+				}
+			]
+		},
+		"stong-calumet-form": {
+			"label": "Calumet & Stong Booking Form",
+			"summary": "Submit a room reservation request through the Calumet & Stong Colleges booking form.",
+			"links": [
+				{
+					"label": "Open Calumet & Stong Form",
+					"url": "https://health.apps01.yorku.ca/machform/view.php?id=138752",
+					"primary": true
+				}
+			]
+		},
+		"scld-sr": {
+			"label": "College Office / SCLD Request",
+			"summary": "Email the college office to reserve. A Service Request (SR) through SCLD is only needed if your event requires a custom room configuration.",
+			"links": []
+		},
+		"scott-library": {
+			"label": "York Libraries Online Booking",
+			"summary": "Reserve study rooms online directly through York University Libraries.",
+			"links": [
+				{
+					"label": "Book a Scott Library Study Room",
+					"url": "https://www.library.yorku.ca/web/ask-services/book-a-study-seatspace-at-the-libraries/",
+					"primary": true
+				}
+			]
+		},
+		"college-email": {
+			"label": "Direct College Email",
+			"summary": "Email the college office directly with your preferred date, time, and group size.",
+			"links": []
+		},
+		"walk-in": {
+			"label": "Drop-In Space",
+			"summary": "Open for walk-in use during operating hours. Contact the college office for special event inquiries.",
+			"links": []
+		}
+	}
+}

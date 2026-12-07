@@ -1,783 +1,542 @@
 [
-	{	
-		"_comment": "================================== Bethune ========================================================================="
-	},
 	{
-		"roomId": "Room 112",
+		"id": "bethune-112",
+		"roomNumber": "Room 112",
 		"buildingId": "BETHUNE",
-		"roomType": "Lounge",
-		"capacity": 92,
+		"category": "Lounge",
 		"name": "Bethune JACS",
-		"position": [43.77298283220886, -79.50905969815224],
-		"hours": "9:00AM-9:00PM",
+		"position": [43.772983, -79.50906],
+		"capacity": { "min": 92, "max": 92 },
+		"hours": { "open": "09:00", "close": "21:00" },
 		"accessibility": ["Near elevator"],
 		"foodAllowed": true,
-		"description": "Big lounge area filled with couches, pool/pong tables.",
-		"imageUrl": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80",
+		"walkInAllowed": false,
+		"description": "Large student lounge filled with couches, pool tables, and ping-pong tables.",
+		"imageUrl": null,
 		"ownerEmail": "bethune@yorku.ca",
-		"otherContactInfo": [
-			{ "type": "text", "text": "Booking handled through TUUS student organization process." },
-			{
-				"type": "link",
-				"label": "TUUS Space and Equipment Info",
-				"url": "https://www.yorku.ca/tuus/reserving-space-equipment-registered-student-organizations/"
-			},
-			{
-				"type": "link",
-				"label": "TUUS Booking Form",
-				"url": "https://tuus.apps01.yorku.ca/machform_py/view.php?id=16918"
-			}
-		]
-
-
+		"bookingChannelId": "tuus",
+		"bookingNotes": []
 	},
-
 	{
-		"roomId": "Room 115",
+		"id": "bethune-115",
+		"roomNumber": "Room 115",
 		"buildingId": "BETHUNE",
-		"roomType": "Lounge",
-		"capacity": 87,
+		"category": "Lounge",
 		"name": "Bethune JCR",
-		"position": [43.773200, -79.508880],
-		"hours": "9:00AM-9:00PM",
+		"position": [43.7732, -79.50888],
+		"capacity": { "min": 87, "max": 87 },
+		"hours": { "open": "09:00", "close": "21:00" },
 		"accessibility": ["Near elevator"],
 		"foodAllowed": false,
-		"description": "Open Lounge. Free to walk in or to book for event.",
-		"imageUrl": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80",
+		"walkInAllowed": true,
+		"description": "Open lounge space. Free to walk in anytime or reserve for a student event.",
+		"imageUrl": null,
 		"ownerEmail": "bethune@yorku.ca",
-		"otherContactInfo": [
-			{ "type": "text", "text": "Free to walk in or to book for event." }
-		]
-		
+		"bookingChannelId": "walk-in",
+		"bookingNotes": ["Free to walk in, or email Bethune College to book for an event."]
 	},
-
 	{
-		"roomId": "Rooms 105, 105B",
+		"id": "bethune-105",
+		"roomNumber": "Rooms 105, 105B",
 		"buildingId": "BETHUNE",
-		"roomType": "Study",
-		"capacity": "6-10",
+		"category": "Study",
 		"name": "Bethune Group Study Rooms",
-		"position": [43.77323920421867, -79.50898991301766],
-		"hours": "9:00AM-9:00PM, 2 hour limit",
+		"position": [43.773239, -79.50899],
+		"capacity": { "min": 6, "max": 10 },
+		"hours": { "open": "09:00", "close": "21:00", "limit": "2-hour limit" },
 		"accessibility": ["Near elevator"],
 		"foodAllowed": false,
-		"description": "Group study rooms.",
-		"imageUrl": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80",
+		"walkInAllowed": false,
+		"description": "Dedicated group study rooms for collaborative work and exam prep.",
+		"imageUrl": null,
 		"ownerEmail": "bethune@yorku.ca",
-		"otherContactInfo": [
-			{ "type": "text", "text": "Bookable by Bethune students through our Self-Service Booking Page :" },
-			{
-				"type": "link",
-				"label": "Bethune Self-Service Booking Page",
-				"url": "https://outlook.office.com/book/BCStudyRooms1@yuoffice.yorku.ca/?ismsaljsauthenabled=true"
-			}
-		]
-	}, 
-
-
-	{
-		"roomId": "Room 105A",
-		"buildingId": "BETHUNE",
-		"roomType": "Study",
-		"capacity": "2",
-		"name": "Bethune Piano Practice Room",
-		"position": [43.77330281515474, -79.50920262306862],
-		"hours": "9:00AM-9:00PM, 1 hour limit",
-		"accessibility": ["Near elevator"],
-		"foodAllowed": false,
-		"description": "Piano Practice Room.",
-		"imageUrl": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80",
-		"ownerEmail": "bethune@yorku.ca",
-		"otherContactInfo": [
-			{ "type": "text", "text": "Bookable by Bethune students through our Self-Service Booking Page :" },
-			{
-				"type": "link",
-				"label": "Bethune Self-Service Booking Page",
-				"url": "https://outlook.office.com/book/BCStudyRooms1@yuoffice.yorku.ca/?ismsaljsauthenabled=true"
-			}
-		]
-	}, 
-
-
-		{
-		"roomId": "Room 203",
-		"buildingId": "BETHUNE",
-		"roomType": "Study",
-		"capacity": "40",
-		"name": "Norman's Seminar",
-		"position": [43.77336251515474, -79.50900062306862],
-		"hours": "9:00AM-9:00PM, 1 hour limit",
-		"accessibility": ["Near elevator"],
-		"foodAllowed": false,
-		"description": "Piano Practice Room.",
-		"imageUrl": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80",
-		"ownerEmail": "bethune@yorku.ca",
-		"otherContactInfo": [
-			{ "type": "text", "text": "Booking handled through TUUS student organization process." },
-			{
-				"type": "link",
-				"label": "TUUS Space and Equipment Info",
-				"url": "https://www.yorku.ca/tuus/reserving-space-equipment-registered-student-organizations/"
-			},
-			{
-				"type": "link",
-				"label": "TUUS Booking Form",
-				"url": "https://tuus.apps01.yorku.ca/machform_py/view.php?id=16918"
-			}
-		]
-	}, 
-
-
-
-
-		{
-		"roomId": "Room 320",
-		"buildingId": "BETHUNE",
-		"roomType": "Study",
-		"capacity": "75",
-		"name": "Gallery Lecture Style",
-		"position": [43.77306251515474, -79.50880062306862],
-		"hours": "9:00AM-9:00PM, 1 hour limit",
-		"accessibility": ["Near elevator"],
-		"foodAllowed": false,
-		"description": "Paul Delaney Gallery. Lecture style room.",
-		"imageUrl": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80",
-		"ownerEmail": "bethune@yorku.ca",
-		"otherContactInfo": [
-			{ "type": "text", "text": "Booking handled through TUUS student organization process." },
-			{
-				"type": "link",
-				"label": "TUUS Space and Equipment Info",
-				"url": "https://www.yorku.ca/tuus/reserving-space-equipment-registered-student-organizations/"
-			},
-			{
-				"type": "link",
-				"label": "TUUS Booking Form",
-				"url": "https://tuus.apps01.yorku.ca/machform_py/view.php?id=16918"
-			}
-		]
-	}, 
-
-
-
-
-
-
-
-
-	{	
-		"_comment": "===================================== Stong ========================================================================="
+		"bookingChannelId": "bethune-self-service",
+		"bookingNotes": []
 	},
-
 	{
-		"roomId": "Room 101",
+		"id": "bethune-105a",
+		"roomNumber": "Room 105A",
+		"buildingId": "BETHUNE",
+		"category": "Study",
+		"name": "Bethune Piano Practice Room",
+		"position": [43.773303, -79.509203],
+		"capacity": { "min": 2, "max": 2 },
+		"hours": { "open": "09:00", "close": "21:00", "limit": "1-hour limit" },
+		"accessibility": ["Near elevator"],
+		"foodAllowed": false,
+		"walkInAllowed": false,
+		"description": "Private practice room equipped with a piano.",
+		"imageUrl": null,
+		"ownerEmail": "bethune@yorku.ca",
+		"bookingChannelId": "bethune-self-service",
+		"bookingNotes": []
+	},
+	{
+		"id": "bethune-203",
+		"roomNumber": "Room 203",
+		"buildingId": "BETHUNE",
+		"category": "Meeting & Event",
+		"name": "Norman's Seminar Room",
+		"position": [43.773363, -79.509001],
+		"capacity": { "min": 40, "max": 40 },
+		"hours": { "open": "09:00", "close": "21:00", "limit": "1-hour limit" },
+		"accessibility": ["Near elevator"],
+		"foodAllowed": false,
+		"walkInAllowed": false,
+		"description": "Seminar room suited for club meetings, presentations, and small workshops.",
+		"imageUrl": null,
+		"ownerEmail": "bethune@yorku.ca",
+		"bookingChannelId": "tuus",
+		"bookingNotes": []
+	},
+	{
+		"id": "bethune-320",
+		"roomNumber": "Room 320",
+		"buildingId": "BETHUNE",
+		"category": "Meeting & Event",
+		"name": "Paul Delaney Gallery",
+		"position": [43.773063, -79.508801],
+		"capacity": { "min": 75, "max": 75 },
+		"hours": { "open": "09:00", "close": "21:00", "limit": "1-hour limit" },
+		"accessibility": ["Near elevator"],
+		"foodAllowed": false,
+		"walkInAllowed": false,
+		"description": "Lecture-style gallery space ideal for speaker sessions, panels, and showcases.",
+		"imageUrl": null,
+		"ownerEmail": "bethune@yorku.ca",
+		"bookingChannelId": "tuus",
+		"bookingNotes": []
+	},
+	{
+		"id": "stong-101",
+		"roomNumber": "Room 101",
 		"buildingId": "STONG",
-		"roomType": "Lab",
-		"capacity": 64,
+		"category": "Workshop",
 		"name": "Stong Workshop Room 101",
-		"position": [43.772738024827824, -79.5087206710825],
-		"hours": "08:00AM-9:00PM",
+		"position": [43.772738, -79.508721],
+		"capacity": { "min": 64, "max": 64 },
+		"hours": { "open": "08:00", "close": "21:00" },
 		"accessibility": ["Near elevator"],
 		"foodAllowed": true,
-		"description": "Workshop Style w/ tables and chairs.",
-		"imageUrl": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80",
+		"walkInAllowed": false,
+		"description": "Workshop-style space equipped with tables and chairs for collaborative sessions.",
+		"imageUrl": null,
 		"ownerEmail": "ccsc@yorku.ca",
-		"otherContactInfo": [
-			{
-				"type": "link",
-				"label": "Stong Booking Form",
-				"url": "https://health.apps01.yorku.ca/machform/view.php?id=138752"
-			}
-		]
-
+		"bookingChannelId": "stong-calumet-form",
+		"bookingNotes": []
 	},
-
 	{
-		"roomId": "Room 118",
+		"id": "stong-118",
+		"roomNumber": "Room 118",
 		"buildingId": "STONG",
-		"roomType": "Committee Meeting Room",
-		"capacity": 12,
-		"name": "Stong Workshop Room 118",
-		"position": [43.77270300827219, -79.50906915134937],
-		"hours": "08:00AM-9:00PM",
-		"accessibility": ["Data not available"],
+		"category": "Meeting & Event",
+		"name": "Stong Committee Room 118",
+		"position": [43.772703, -79.509069],
+		"capacity": { "min": 12, "max": 12 },
+		"hours": { "open": "08:00", "close": "21:00" },
+		"accessibility": [],
 		"foodAllowed": false,
-		"description": "Committtee Meeting w/ long table and chairs.",
-		"imageUrl": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80",
+		"walkInAllowed": false,
+		"description": "Committee meeting room with a long conference table and chairs.",
+		"imageUrl": null,
 		"ownerEmail": "ccsc@yorku.ca",
-		"otherContactInfo": [
-			{
-				"type": "link",
-				"label": "Stong Booking Form",
-				"url": "https://health.apps01.yorku.ca/machform/view.php?id=138752"
-			}
-		]
-
+		"bookingChannelId": "stong-calumet-form",
+		"bookingNotes": []
 	},
-
-
 	{
-		"roomId": "Room 201",
+		"id": "stong-201",
+		"roomNumber": "Room 201",
 		"buildingId": "STONG",
-		"roomType": "Lab",
-		"capacity": 18,
+		"category": "Workshop",
 		"name": "Stong Workshop Room 201",
-		"position": [43.77282407402698, -79.50842408509331],
-		"hours": "08:00AM-9:00PM",
-		"accessibility": ["Data not available"],
+		"position": [43.772824, -79.508424],
+		"capacity": { "min": 18, "max": 18 },
+		"hours": { "open": "08:00", "close": "21:00" },
+		"accessibility": [],
 		"foodAllowed": false,
-		"description": "Workshop Styles  w/ tables chairs, couches, lounge chairs",
-		"imageUrl": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80",
+		"walkInAllowed": false,
+		"description": "Flexible workshop room with tables, chairs, couches, and lounge seating.",
+		"imageUrl": null,
 		"ownerEmail": "ccsc@yorku.ca",
-		"otherContactInfo": [
-			{
-				"type": "link",
-				"label": "Stong Booking Form",
-				"url": "https://health.apps01.yorku.ca/machform/view.php?id=138752"
-			}
-		]
-
+		"bookingChannelId": "stong-calumet-form",
+		"bookingNotes": []
 	},
-
-
 	{
-		"roomId": "Room 309",
+		"id": "stong-309",
+		"roomNumber": "Room 309",
 		"buildingId": "STONG",
-		"roomType": "Committee Meeting Room",
-		"capacity": "12-15",
-		"name": "Stong Workshop Room 309",
-		"position": [43.77282407402698, -79.5081408509331],
-		"hours": "08:00AM-9:00PM",
-		"accessibility": ["Data not available"],
+		"category": "Meeting & Event",
+		"name": "Stong Committee Room 309",
+		"position": [43.772824, -79.508141],
+		"capacity": { "min": 12, "max": 15 },
+		"hours": { "open": "08:00", "close": "21:00" },
+		"accessibility": [],
 		"foodAllowed": false,
-		"description": "Committtee Meeting w/ long table and chairs.",
-		"imageUrl": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80",
+		"walkInAllowed": false,
+		"description": "Committee meeting room with a long conference table and chairs.",
+		"imageUrl": null,
 		"ownerEmail": "ccsc@yorku.ca",
-		"otherContactInfo": [
-			{
-				"type": "link",
-				"label": "Stong Booking Form",
-				"url": "https://health.apps01.yorku.ca/machform/view.php?id=138752"
-			}
-		]
-
+		"bookingChannelId": "stong-calumet-form",
+		"bookingNotes": []
 	},
-
-
-
-
-
 	{
-		"roomId": "Room 111/JCR",
+		"id": "stong-111-jcr",
+		"roomNumber": "Room 111 / JCR",
 		"buildingId": "STONG",
-		"roomType": "Commons Room",
-		"capacity": "N/A",
-		"name": "Junior Common Room",
-		"position": [43.77272407402698, -79.5081408509331],
-		"hours": "09:00AM-6:00PM",
-		"accessibility": ["Data not available"],
+		"category": "Common Room",
+		"name": "Stong Junior Common Room",
+		"position": [43.772724, -79.508141],
+		"capacity": null,
+		"hours": { "open": "09:00", "close": "18:00" },
+		"accessibility": [],
 		"foodAllowed": false,
-		"description": "Committtee Meeting w/ long table and chairs.",
-		"imageUrl": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80",
+		"walkInAllowed": true,
+		"description": "Open Junior Common Room at Stong College for casual studying and hanging out.",
+		"imageUrl": null,
 		"ownerEmail": "ccsc@yorku.ca",
-		"otherContactInfo": [
-			{
-				"type": "text", "text": "Free to walk in."
-			}
-		]
-
+		"bookingChannelId": "walk-in",
+		"bookingNotes": ["Free to walk in during operating hours."]
 	},
-
-
-	{	
-		"_comment": "===================================== Calumet ========================================================================="
-	},
-
 	{
-		"roomId": "Room 214",
+		"id": "calumet-214",
+		"roomNumber": "Room 214",
 		"buildingId": "CALUMET",
-		"roomType": "Committee Meeting Room",
-		"capacity": "20",
+		"category": "Meeting & Event",
 		"name": "Calumet Room 214",
-		"position": [43.77279403783779, -79.50996230259895],
-		"hours": "09:00AM-6:00PM",
-		"accessibility": ["Data not available"],
+		"position": [43.772794, -79.509962],
+		"capacity": { "min": 20, "max": 20 },
+		"hours": { "open": "09:00", "close": "18:00" },
+		"accessibility": [],
 		"foodAllowed": false,
-		"description": "Committee Meeting Room w/ tables , chairs, 6 couches , 8 lounches).",
-		"imageUrl": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80",
+		"walkInAllowed": false,
+		"description": "Committee meeting room with tables, chairs, 6 couches, and 8 lounge chairs.",
+		"imageUrl": null,
 		"ownerEmail": "ccsc@yorku.ca",
-		"otherContactInfo": [
-			{
-				"type": "link",
-				"label": "Calumet Booking Form",
-				"url": "https://health.apps01.yorku.ca/machform/view.php?id=138752"
-			}
-		]
-
+		"bookingChannelId": "stong-calumet-form",
+		"bookingNotes": []
 	},
-
-
-
 	{
-		"roomId": "Junior Common Room",
+		"id": "calumet-jcr",
+		"roomNumber": "Junior Common Room",
 		"buildingId": "CALUMET",
-		"roomType": "Commons Room",
-		"capacity": "N/A",
-		"name": "Junior Common Room",
-		"position": [43.772810453522716, -79.50980316731112],
-		"hours": "09:00AM-6:00PM",
-		"accessibility": ["Data not available"],
+		"category": "Common Room",
+		"name": "Calumet Junior Common Room",
+		"position": [43.77281, -79.509803],
+		"capacity": null,
+		"hours": { "open": "09:00", "close": "18:00" },
+		"accessibility": [],
 		"foodAllowed": false,
-		"description": "Junior Common Room.",
-		"imageUrl": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80",
+		"walkInAllowed": true,
+		"description": "Welcoming common room in Calumet College. Open for walk-ins or group reservations.",
+		"imageUrl": null,
 		"ownerEmail": "ccsc@yorku.ca",
-		"otherContactInfo": [
-			{
-				"type": "text", "text": "Free to walk in or book."
-			},
-			{
-				"type": "link",
-				"label": "Calumet Booking Form",
-				"url": "https://health.apps01.yorku.ca/machform/view.php?id=138752"
-			}
-		]
-
+		"bookingChannelId": "stong-calumet-form",
+		"bookingNotes": ["Free to walk in, or submit the form to book for a group event."]
 	},
-
-
 	{
-		"roomId": "Room 127",
+		"id": "calumet-127",
+		"roomNumber": "Room 127",
 		"buildingId": "CALUMET",
-		"roomType": "Lounge",
-		"capacity": "N/A",
+		"category": "Lounge",
 		"name": "Calumet Lounge",
-		"position": [43.772810453522716, -79.50980316731112],
-		"hours": "09:00AM-6:00PM",
-		"accessibility": ["Data not available"],
+		"position": [43.772875, -79.509695],
+		"capacity": null,
+		"hours": { "open": "09:00", "close": "18:00" },
+		"accessibility": [],
 		"foodAllowed": false,
-		"description": "Calumet Lounge.",
-		"imageUrl": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80",
+		"walkInAllowed": false,
+		"description": "Relaxed lounge room located in Calumet College.",
+		"imageUrl": null,
 		"ownerEmail": "ccsc@yorku.ca",
-		"otherContactInfo": [
-			{
-				"type": "link",
-				"label": "Calumet Booking Form",
-				"url": "https://health.apps01.yorku.ca/machform/view.php?id=138752"
-			}
-		]
-
+		"bookingChannelId": "stong-calumet-form",
+		"bookingNotes": []
 	},
-
-
-
-		{	
-		"_comment": "===================================== New College ========================================================================="
-		},
-
-
 	{
-		"roomId": "New College Courtyard",
+		"id": "newcollege-courtyard",
+		"roomNumber": "Courtyard",
 		"buildingId": "NEWCOLLEGE",
-		"roomType": "Courtyard",
-		"capacity": "N/A",
+		"category": "Courtyard",
 		"name": "New College Courtyard",
-		"position": [43.77076264006865, -79.50206479949122],
-		"hours": "09:00AM-6:00PM",
-		"accessibility": ["Data not available"],
+		"position": [43.770763, -79.502065],
+		"capacity": null,
+		"hours": { "open": "09:00", "close": "18:00" },
+		"accessibility": [],
 		"foodAllowed": false,
-		"description": "New College Courtyard.",
-		"imageUrl": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80",
+		"walkInAllowed": false,
+		"description": "Outdoor courtyard space at New College suited for warm-weather gatherings.",
+		"imageUrl": null,
 		"ownerEmail": "newcol@yorku.ca",
-		"otherContactInfo": [
-			{
-				"type": "text", "text": "Service Request (SR) is only required for events requiring a different room configuration, Registered Student Organizations (RSO) should submit a SR through SCLD."
-			}
-		]
-
+		"bookingChannelId": "scld-sr",
+		"bookingNotes": []
 	},
-
 	{
-		"roomId": "Atkinson 002",
+		"id": "newcollege-atkinson-002",
+		"roomNumber": "Atkinson 002",
 		"buildingId": "NEWCOLLEGE",
-		"roomType": "Lounge",
-		"capacity": "N/A",
+		"category": "Lounge",
 		"name": "Atkinson Lounge",
-		"position": [43.77101993818194, -79.50247754585976],
-		"hours": "09:00AM-6:00PM",
-		"accessibility": ["Data not available"],
+		"position": [43.77102, -79.502478],
+		"capacity": null,
+		"hours": { "open": "09:00", "close": "18:00" },
+		"accessibility": [],
 		"foodAllowed": false,
-		"description": "Atkinson Lounge.",
-		"imageUrl": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80",
+		"walkInAllowed": false,
+		"description": "Student lounge located on the ground floor of Atkinson.",
+		"imageUrl": null,
 		"ownerEmail": "newcol@yorku.ca",
-		"otherContactInfo": [
-		
-		]
-
+		"bookingChannelId": "college-email",
+		"bookingNotes": []
 	},
-
 	{
-		"roomId": "Atkinson 107",
+		"id": "newcollege-atkinson-107",
+		"roomNumber": "Atkinson 107",
 		"buildingId": "NEWCOLLEGE",
-		"roomType": "Lounge",
-		"capacity": "N/A",
+		"category": "Lounge",
 		"name": "The Loft",
-		"position": [43.77136857025657, -79.502544601083],
-		"hours": "09:00AM-6:00PM",
-		"accessibility": ["Data not available"],
+		"position": [43.771369, -79.502545],
+		"capacity": null,
+		"hours": { "open": "09:00", "close": "18:00" },
+		"accessibility": [],
 		"foodAllowed": false,
-		"description": "The Loft.",
-		"imageUrl": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80",
+		"walkInAllowed": false,
+		"description": "Cozy lounge space in Atkinson 107 managed by New College.",
+		"imageUrl": null,
 		"ownerEmail": "newcol@yorku.ca",
-		"otherContactInfo": [
-		
-		]
-
+		"bookingChannelId": "college-email",
+		"bookingNotes": []
 	},
-
-
-
-		{	
-		"_comment": "===================================== Founders ========================================================================="
-		},
-
-
-
 	{
-		"roomId": "Founders Courtyard",
+		"id": "founders-courtyard",
+		"roomNumber": "Courtyard",
 		"buildingId": "FOUNDERS",
-		"roomType": "Courtyard",
-		"capacity": "N/A",
+		"category": "Courtyard",
 		"name": "Founders Courtyard",
-		"position": [43.776038251784854, -79.50365018531255],
-		"hours": "09:00AM-6:00PM",
-		"accessibility": ["Data not available"],
+		"position": [43.776038, -79.50365],
+		"capacity": null,
+		"hours": { "open": "09:00", "close": "18:00" },
+		"accessibility": [],
 		"foodAllowed": false,
-		"description": "Founders Courtyard.",
-		"imageUrl": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80",
+		"walkInAllowed": false,
+		"description": "Central outdoor courtyard enclosed by Founders College.",
+		"imageUrl": null,
 		"ownerEmail": "founders@yorku.ca",
-		"otherContactInfo": [
-			{ "type": "text", "text": "Booking handled through TUUS student organization process." },
-			{
-				"type": "link",
-				"label": "TUUS Space and Equipment Info",
-				"url": "https://www.yorku.ca/tuus/reserving-space-equipment-registered-student-organizations/"
-			},
-			{
-				"type": "link",
-				"label": "TUUS Booking Form",
-				"url": "https://tuus.apps01.yorku.ca/machform_py/view.php?id=16918"
-			}
-
-		]
-
+		"bookingChannelId": "tuus",
+		"bookingNotes": []
 	},
-
-
-
 	{
-		"roomId": "Room 015A",
+		"id": "founders-015a",
+		"roomNumber": "Room 015A",
 		"buildingId": "FOUNDERS",
-		"roomType": "Dining Room",
-		"capacity": "36",
+		"category": "Meeting & Event",
 		"name": "Founders Dining Room",
-		"position": [43.77608444013527, -79.50344757477325],
-		"hours": "09:00AM-6:00PM",
-		"accessibility": ["Data not available"],
+		"position": [43.776084, -79.503448],
+		"capacity": { "min": 36, "max": 36 },
+		"hours": { "open": "09:00", "close": "18:00" },
+		"accessibility": [],
 		"foodAllowed": false,
-		"description": "Classroom style. Rectangular tables w/ chairs.",
-		"imageUrl": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80",
+		"walkInAllowed": false,
+		"description": "Classroom-style room with rectangular tables and chairs.",
+		"imageUrl": null,
 		"ownerEmail": "founders@yorku.ca",
-		"otherContactInfo": [
-			{ "type": "text", "text": "Service Request (SR) is only required for events requiring a different room configuration, Registered Student Organizations (RSO) should submit a SR through SCLD." }
-			, {"type": "text", "text": "This is only bookable during the summer term."}
-		]
-
+		"bookingChannelId": "scld-sr",
+		"bookingNotes": ["Only bookable during the summer term."]
 	},
-
-
-
 	{
-		"roomId": "Room 152",
+		"id": "founders-152",
+		"roomNumber": "Room 152",
 		"buildingId": "FOUNDERS",
-		"roomType": "Assembly Hall",
-		"capacity": "160-250",
+		"category": "Meeting & Event",
 		"name": "Founders Assembly Hall",
-		"position": [43.77590820413416, -79.50298657960205],
-		"hours": "09:00AM-5:00PM",
-		"accessibility": ["Data not available"],
+		"position": [43.775908, -79.502987],
+		"capacity": { "min": 160, "max": 250 },
+		"hours": { "open": "09:00", "close": "17:00" },
+		"accessibility": [],
 		"foodAllowed": false,
-		"description": "Open room. Lots of space, small tables, chairs.",
+		"walkInAllowed": false,
+		"description": "Large open hall with generous floor space, small tables, and chairs for major events.",
 		"imageUrl": "/roomImages/FoundersAssemblyHall.png",
 		"ownerEmail": "founders@yorku.ca",
-		"otherContactInfo": [
-			{ "type": "text", "text": "Service Request (SR) is only required for events requiring a different room configuration, Registered Student Organizations (RSO) should submit a SR through SCLD." }
-
-		]
-
+		"bookingChannelId": "scld-sr",
+		"bookingNotes": []
 	},
-
-
-
-
 	{
-		"roomId": "Room 303",
+		"id": "founders-303",
+		"roomNumber": "Room 303",
 		"buildingId": "FOUNDERS",
-		"roomType": "Committee Meeting Room",
-		"capacity": "30",
-		"name": "Brain Cragg Committee Room",
-		"position": [43.77614547780351, -79.50321889155168],
-		"hours": "09:00AM-6:00PM",
-		"accessibility": ["Data not available"],
+		"category": "Meeting & Event",
+		"name": "Brian Cragg Committee Room",
+		"position": [43.776145, -79.503219],
+		"capacity": { "min": 30, "max": 30 },
+		"hours": { "open": "09:00", "close": "18:00" },
+		"accessibility": [],
 		"foodAllowed": false,
-		"description": "Boardroom Style (Rectangular tables with chairs.)",
-		"imageUrl": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80",
+		"walkInAllowed": false,
+		"description": "Boardroom-style meeting space with rectangular tables and chairs.",
+		"imageUrl": null,
 		"ownerEmail": "founders@yorku.ca",
-		"otherContactInfo": [
-			{ "type": "text", "text": "Service Request (SR) is only required for events requiring a different room configuration, Registered Student Organizations (RSO) should submit a SR through SCLD." }
-
-		]
-
+		"bookingChannelId": "scld-sr",
+		"bookingNotes": []
 	},
-
-
 	{
-		"roomId": "Room 305",
+		"id": "founders-305",
+		"roomNumber": "Room 305",
 		"buildingId": "FOUNDERS",
-		"roomType": "Commons Room",
-		"capacity": "48-60",
+		"category": "Common Room",
 		"name": "Founders Senior Common Room",
-		"position": [43.77593417346852, -79.50335969253642],
-		"hours": "09:00AM-6:00PM",
-		"accessibility": ["Data not available"],
+		"position": [43.775934, -79.50336],
+		"capacity": { "min": 48, "max": 60 },
+		"hours": { "open": "09:00", "close": "18:00" },
+		"accessibility": [],
 		"foodAllowed": false,
-		"description": "Open study space.",
-		"imageUrl": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80",
+		"walkInAllowed": false,
+		"description": "Open common and study space at Founders College.",
+		"imageUrl": null,
 		"ownerEmail": "founders@yorku.ca",
-		"otherContactInfo": [
-			{ "type": "text", "text": "Service Request (SR) is only required for events requiring a different room configuration, Registered Student Organizations (RSO) should submit a SR through SCLD." }
-
-		]
-
+		"bookingChannelId": "scld-sr",
+		"bookingNotes": []
 	},
-
-
 	{
-		"_comment": "===================================== Mclaughlin ========================================================================="
-	},
-
-
-	{
-		"roomId": "Room 014",
+		"id": "mclaughlin-014",
+		"roomNumber": "Room 014",
 		"buildingId": "MCLAUGHLIN",
-		"roomType": "Commons Room",
-		"capacity": "75",
-		"name": "Mclaughlin Junior Common Room",
-		"position": [43.77674612342031, -79.50225988827069],
-		"hours": "09:00AM-6:00PM",
-		"accessibility": ["Data not available"],
+		"category": "Common Room",
+		"name": "McLaughlin Junior Common Room",
+		"position": [43.776746, -79.50226],
+		"capacity": { "min": 75, "max": 75 },
+		"hours": { "open": "09:00", "close": "18:00" },
+		"accessibility": [],
 		"foodAllowed": false,
-		"description": "Lecture style room",
-		"imageUrl": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80",
+		"walkInAllowed": false,
+		"description": "Lecture-style common room for larger student gatherings and talks.",
+		"imageUrl": null,
 		"ownerEmail": "lapscolleges@yorku.ca",
-		"otherContactInfo": [
-			{ "type": "text", "text": "Service Request (SR) is only required for events requiring a different room configuration, Registered Student Organizations (RSO) should submit a SR through SCLD." }
-
-		]
-
+		"bookingChannelId": "scld-sr",
+		"bookingNotes": []
 	},
-
-
-
 	{
-		"roomId": "Room 049",
+		"id": "mclaughlin-049",
+		"roomNumber": "Room 049",
 		"buildingId": "MCLAUGHLIN",
-		"roomType": "Multipurpose Room",
-		"capacity": "21",
-		"name": "Dining/Multipurpose Room",
-		"position": [43.77676160530492, -79.50267776151244],
-		"hours": "09:00AM-6:00PM",
-		"accessibility": ["Data not available"],
+		"category": "Meeting & Event",
+		"name": "McLaughlin Multipurpose Room",
+		"position": [43.776762, -79.502678],
+		"capacity": { "min": 21, "max": 21 },
+		"hours": { "open": "09:00", "close": "18:00" },
+		"accessibility": [],
 		"foodAllowed": false,
-		"description": "U-shaped room.",
-		"imageUrl": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80",
+		"walkInAllowed": false,
+		"description": "U-shaped dining and multipurpose room suitable for discussions and roundtables.",
+		"imageUrl": null,
 		"ownerEmail": "lapscolleges@yorku.ca",
-		"otherContactInfo": [
-			{ "type": "text", "text": "Service Request (SR) is only required for events requiring a different room configuration, Registered Student Organizations (RSO) should submit a SR through SCLD." }
-
-		]
-
+		"bookingChannelId": "scld-sr",
+		"bookingNotes": []
 	},
-
-
 	{
-		"roomId": "Room 140",
+		"id": "mclaughlin-140",
+		"roomNumber": "Room 140",
 		"buildingId": "MCLAUGHLIN",
-		"roomType": "Commons Room",
-		"capacity": "34",
-		"name": "Senior Common Room",
-		"position": [43.77665703676143, -79.50255224905514],
-		"hours": "09:00AM-6:00PM",
-		"accessibility": ["Data not available"],
+		"category": "Common Room",
+		"name": "McLaughlin Senior Common Room",
+		"position": [43.776657, -79.502552],
+		"capacity": { "min": 34, "max": 34 },
+		"hours": { "open": "09:00", "close": "18:00" },
+		"accessibility": [],
 		"foodAllowed": false,
-		"description": "Lounge style seating and tables set-up boardroom style.",
-		"imageUrl": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80",
+		"walkInAllowed": false,
+		"description": "Common room with lounge-style seating and boardroom-style tables.",
+		"imageUrl": null,
 		"ownerEmail": "lapscolleges@yorku.ca",
-		"otherContactInfo": [
-			{ "type": "text", "text": "Service Request (SR) is only required for events requiring a different room configuration, Registered Student Organizations (RSO) should submit a SR through SCLD." }
-
-		]
-
+		"bookingChannelId": "scld-sr",
+		"bookingNotes": []
 	},
-
-
-
 	{
-		"roomId": "Room 140",
+		"id": "mclaughlin-courtyard",
+		"roomNumber": "Courtyard",
 		"buildingId": "MCLAUGHLIN",
-		"roomType": "Courtyard",
-		"capacity": "N/A",
-		"name": "Mclaughlin Courtyard",
-		"position": [43.77691356401698, -79.50244298764454],
-		"hours": "09:00AM-6:00PM",
-		"accessibility": ["Data not available"],
+		"category": "Courtyard",
+		"name": "McLaughlin Courtyard",
+		"position": [43.776914, -79.502443],
+		"capacity": null,
+		"hours": { "open": "09:00", "close": "18:00" },
+		"accessibility": [],
 		"foodAllowed": false,
-		"description": "Courtyard near entrance of McLaughlin College & Residence.",
-		"imageUrl": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80",
+		"walkInAllowed": false,
+		"description": "Outdoor courtyard near the entrance of McLaughlin College & Residence.",
+		"imageUrl": null,
 		"ownerEmail": "lapscolleges@yorku.ca",
-		"otherContactInfo": [
-			{ "type": "text", "text": "Service Request (SR) is only required for events requiring a different room configuration, Registered Student Organizations (RSO) should submit a SR through SCLD." }
-
-		]
-
+		"bookingChannelId": "scld-sr",
+		"bookingNotes": []
 	},
-
-
-
-
-
-
-	{	
-		"_comment": "===================================== Vanier ========================================================================="
-	},
-
-
 	{
-		"roomId": "Room 001",
+		"id": "vanier-001",
+		"roomNumber": "Room 001",
 		"buildingId": "VANIER",
-		"roomType": "Commons Room",
-		"capacity": "100",
-		"name": "Junior Common Room / The Renaissance",
-		"position": [43.77570225182536, -79.5021499177059],
-		"hours": "09:00AM-6:00PM",
-		"accessibility": ["Data not available"],
+		"category": "Common Room",
+		"name": "The Renaissance (Vanier JCR)",
+		"position": [43.775702, -79.50215],
+		"capacity": { "min": 100, "max": 100 },
+		"hours": { "open": "09:00", "close": "18:00" },
+		"accessibility": [],
 		"foodAllowed": false,
-		"description": "Mix of tables and chairs and lounge type seating.",
-		"imageUrl": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80",
+		"walkInAllowed": false,
+		"description": "Spacious Junior Common Room with a mix of tables, chairs, and lounge seating.",
+		"imageUrl": null,
 		"ownerEmail": "lapscolleges@yorku.ca",
-		"otherContactInfo": [
-			{ "type": "text", "text": "Service Request (SR) is only required for events requiring a different room configuration, Registered Student Organizations (RSO) should submit a SR through SCLD." }
-
-		]
-
+		"bookingChannelId": "scld-sr",
+		"bookingNotes": []
 	},
-
 	{
-		"roomId": "Room 010",
+		"id": "vanier-010",
+		"roomNumber": "Room 010",
 		"buildingId": "VANIER",
-		"roomType": "Commons Room",
-		"capacity": "40",
-		"name": "Senior Common Room",
-		"position": [43.775464405360886, -79.5020643384809],
-		"hours": "09:00AM-6:00PM",
-		"accessibility": ["Data not available"],
+		"category": "Common Room",
+		"name": "Vanier Senior Common Room",
+		"position": [43.775464, -79.502064],
+		"capacity": { "min": 40, "max": 40 },
+		"hours": { "open": "09:00", "close": "18:00" },
+		"accessibility": [],
 		"foodAllowed": false,
-		"description": "Lounge with non-standard seating.",
-		"imageUrl": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80",
+		"walkInAllowed": false,
+		"description": "Comfortable common room lounge with non-standard flexible seating.",
+		"imageUrl": null,
 		"ownerEmail": "lapscolleges@yorku.ca",
-		"otherContactInfo": [
-			{ "type": "text", "text": "Service Request (SR) is only required for events requiring a different room configuration, Registered Student Organizations (RSO) should submit a SR through SCLD." }
-
-		]
-
+		"bookingChannelId": "scld-sr",
+		"bookingNotes": []
 	},
-
-
 	{
-		"roomId": "Room 010",
+		"id": "vanier-courtyard",
+		"roomNumber": "Courtyard",
 		"buildingId": "VANIER",
-		"roomType": "Courtyard",
-		"capacity": "N/A",
+		"category": "Courtyard",
 		"name": "Vanier Courtyard",
-		"position": [43.77529196608774, -79.5025100712991],
-		"hours": "09:00AM-6:00PM",
-		"accessibility": ["Data not available"],
+		"position": [43.775292, -79.50251],
+		"capacity": null,
+		"hours": { "open": "09:00", "close": "18:00" },
+		"accessibility": [],
 		"foodAllowed": false,
-		"description": "Courtyard near entrance of Vanier College & Residence.",
-		"imageUrl": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80",
+		"walkInAllowed": false,
+		"description": "Outdoor courtyard near the entrance of Vanier College & Residence.",
+		"imageUrl": null,
 		"ownerEmail": "lapscolleges@yorku.ca",
-		"otherContactInfo": [
-			{ "type": "text", "text": "Service Request (SR) is only required for events requiring a different room configuration, Registered Student Organizations (RSO) should submit a SR through SCLD." }
-
-		]
-
+		"bookingChannelId": "scld-sr",
+		"bookingNotes": []
 	},
-
-		{	
-		"_comment": "===================================== Other ========================================================================="
-		},
-
-
-
 	{
-		"roomId": "Scott Library",
-		"buildingId": "OTHER",
-		"roomType": "Study",
-		"capacity": "N/A",
-		"name": "Study Rooms",
-		"position": [43.77239803506958, -79.50549032078968],
-		"hours": "08:00AM-11:00PM",
-		"accessibility": ["Data not available"],
+		"id": "scott-library-study",
+		"roomNumber": "Scott Library",
+		"buildingId": "SCOTT",
+		"category": "Study",
+		"name": "Scott Library Study Rooms",
+		"position": [43.772398, -79.50549],
+		"capacity": null,
+		"hours": { "open": "08:00", "close": "23:00" },
+		"accessibility": [],
 		"foodAllowed": false,
-		"description": "Small study rooms located in Scott Library. Bookable through the library website.",
-		"imageUrl": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80",
-		"ownerEmail": "N/A",
-		"otherContactInfo": [
-			{
-				"type": "link",
-				"label": "Scott Library Booking",
-				"url": "https://www.library.yorku.ca/web/ask-services/book-a-study-seatspace-at-the-libraries/"
-			}
-		]
-
-	},
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-		{	
-		"_comment": "===================================== Other rooms ========================================================================="
-		}
-
-
-
-
-
-
-
+		"walkInAllowed": false,
+		"description": "Small study rooms located inside Scott Library, bookable online through the library website.",
+		"imageUrl": null,
+		"ownerEmail": null,
+		"bookingChannelId": "scott-library",
+		"bookingNotes": []
+	}
 ]

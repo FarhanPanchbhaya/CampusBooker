@@ -1,41 +1,64 @@
-# Campus Booker
+# Campus Booker — Reactivate York
 
-A lightweight site/program that shows York University's easily bookable campus spaces on an interactive map, along with instructions on how to book the space. See the website [here](https://reactivateyork-booker.vercel.app/).
+An interactive campus map and directory that helps York University students discover and book available common rooms, study rooms, lounges, workshops, meeting spaces, and courtyards across Keele Campus.
+
+Live deployment: [reactivateyork-booker.vercel.app](https://reactivateyork-booker.vercel.app/)
 
 ## Features
 
-- Red map markers for room locations
-- Click marker to view room image/details
-- Description includes hours, accessibility, food policy
-- Booking information including contacts or forms
+- **Interactive Campus Map**: Category-coded map pins, clickable college overview hubs when zoomed out, hover synchronization with the directory list, and a Campus / Clean / Detailed map layer switcher.
+- **Smart Filtering & Search**: Filter by college/building, space category (`Common Room`, `Lounge`, `Study`, `Meeting & Event`, `Workshop`, `Courtyard`), `Walk-in OK`, `Food allowed`, and live `Open now` status (evaluated in `America/Toronto` time).
+- **Actionable Booking Drawer**: Direct booking form links, one-click prefilled booking email drafts, copyable college emails, shareable room URLs (`?space=<id>`), and Google Maps directions.
+- **Normalized, Validated JSON Data**: Zero duplicated booking info blocks or comment-hack entries, backed by an automated schema validator.
 
 ## Tech Stack
 
-- React + Vite
+- React 18 + Vite
 - Leaflet + React Leaflet
-- JSON files as the data source (may switch to database in future)
+- Normalized JSON data files + Node validation script
 
-## JSON
+## Data Structure (`src/data/`)
 
-- `src/data/rooms.json`
-  - Update room details, descriptions, images, and booking contact
-  - Set `roomType` for top filter categories: `Study`, `Event`, `Lab`, `Studio`, `Sport`
-  - `otherContactInfo` supports mixed text and links
+The data layer is split into three clean files joined by `src/data/index.js`:
 
-Example `otherContactInfo` format:
+1. **`src/data/buildings.json`** — Allowed campus buildings/colleges, short names, codes, and center coordinates.
+2. **`src/data/bookingChannels.json`** — Reusable booking workflows (TUUS, Bethune Self-Service, Calumet & Stong MachForm, SCLD Service Request, York Libraries, etc.) so shared links and instructions are updated in one place.
+3. **`src/data/rooms.json`** — Strictly typed list of bookable spaces referencing `buildingId` and `bookingChannelId`.
+
+### Example Space Entry
 
 ```json
-"otherContactInfo": [
-  { "type": "text", "text": "Bookings require college approval first." },
-  { "type": "link", "label": "Booking Form", "url": "https://example.com/form" },
-  "https://example.com/alternate-link"
-]
+{
+  "id": "bethune-112",
+  "roomNumber": "Room 112",
+  "buildingId": "BETHUNE",
+  "category": "Lounge",
+  "name": "Bethune JACS",
+  "position": [43.772983, -79.50906],
+  "capacity": { "min": 92, "max": 92 },
+  "hours": { "open": "09:00", "close": "21:00" },
+  "accessibility": ["Near elevator"],
+  "foodAllowed": true,
+  "walkInAllowed": false,
+  "description": "Large student lounge filled with couches, pool tables, and ping-pong tables.",
+  "imageUrl": null,
+  "ownerEmail": "bethune@yorku.ca",
+  "bookingChannelId": "tuus",
+  "bookingNotes": []
+}
 ```
 
+### Validating Data
 
+Run the built-in validator after editing any JSON file (also runs automatically during `npm run build`):
 
+```bash
+npm run validate:data
+```
 
-## Run locally
+It checks unique IDs, valid building/channel references, valid categories, 24-hour time formats, valid email addresses, non-overlapping map coordinates, and existing local image paths.
+
+## Run Locally
 
 ```bash
 npm install
@@ -47,5 +70,3 @@ npm run dev
 ```bash
 npm run build
 ```
-
-
